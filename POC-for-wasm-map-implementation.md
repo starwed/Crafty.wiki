@@ -1,6 +1,3 @@
-Wrapping up wasm
-================
-
 Crafty is a javascript game framework.  Recently(-ish) I tried replacing Crafty's existing spatial map implementation with one written in rust and compiled to web assembly (wasm).  This is a quick summary of my experience doing so.
 
 Background
